@@ -10,7 +10,9 @@ If the object should be fillable by the player
 5. Use the 3 recently created game objects to populate the remaining fields in the 'LiquidContainer' component.
 
 If the object should be pourable by the player
-1. Add the 'Pourable' component to the object
-2. Make an empty child and move it to the spout location of the object then name it 'spout' and add it to 'Pourable'
-3. Add the 'Stream' prefab from 'GamePrefabs' for the remaining 'Pourable' field.
+1. Check the 'isPourable' boolean in the 'LiquidContainer' component
+2. Make an empty child and move it to the spout location of the object then add it to the 'spout' field
+3. Add the 'Stream' prefab from 'GamePrefabs' for the 'Stream prefab' field
+4. Check the 'Variable Pour Rate' if this object should increase pouring volume when it is tipped over more (good for objects with open tops like a bucket, not for narrow openings like an oil bottle)
+5. Modify the 'Pour rate multiplier' if necessary
  
