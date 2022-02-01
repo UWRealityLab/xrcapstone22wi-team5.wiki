@@ -3,7 +3,8 @@ s = seconds (nearest whole), C = degrees Celsius (1 decimal place), g = grams (2
 |Component|UI View|
 |----------|---------|
 |Temperature| current temp(C)|
-|Steak|name ("Steak"), rest time(s), sear time(s),doneness label, salt(g), pepper(g)|
+|Cookable| status ("Raw", "Cooked", "Burnt")|
+|Steak|name ("Steak"), rest time(s), sear time (s),doneness label (string), salt(g), pepper(g)|
 |Fries|name ("Fries"), salt(g), parsley(g)|
 |Bearnaise| name ("Bearnaise"), amount in container (g), heating time(s)|
 |Knob| Setting label |
