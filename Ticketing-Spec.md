@@ -9,3 +9,8 @@ For now, we can use a primitive placeholder but the system must
 Will require prefabs for
 1. Tickets using TextMeshPro for printed text
 2. Ticket printing machine with button and indicator light
+
+How to hook up to game manager
+1. In the game manager script in the method "DrawOrder()" have it instantiate a prefab of your ticket (replace the ticket prefab already in there)
+2. This ticket prefab must have the printable component. The game manager will populate its order number and order string
+3. Done!
