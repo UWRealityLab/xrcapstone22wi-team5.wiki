@@ -4,3 +4,5 @@ When making a new grab interactable, follow these steps:
 3. In the 'Rigidbody' component set 'Interpolate' to 'Interpolate'
 4. In the 'XR Grab Interactable' component, set 'Movement Type' to 'Velocity Tracking.' This prevents held objects from phasing through the environment
 5. Set the game object's layer to 'Interactables'
+
+Note: for objects that need to sync over the network, add the 'XR Grab Network Interactable' instead of the normal grab interactable. (For more info look at the network interactables wiki)
