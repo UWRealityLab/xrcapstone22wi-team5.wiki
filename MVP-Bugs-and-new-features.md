@@ -19,7 +19,7 @@ New features:
 
 - Players can’t pronounce station names, change the naming scheme to colors: “Blue, red, green” (Laksh)
 
-- Tool tips for where to start (Grab steaks here, get fries here, get sauce here) (Katherine)
+- Tool tips for where to start (Grab steaks here, get fries here, get sauce here, turn on stove here, etc) (Katherine)
 
 - Add universal 10-second countdown before game starts to networking and UI (Laksh and Katherine)
 
