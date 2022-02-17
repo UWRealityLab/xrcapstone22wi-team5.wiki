@@ -24,3 +24,5 @@ New features:
 - Add universal 10-second countdown before game starts to networking and UI (Laksh and Katherine)
 
 - Add a ticket queue for head chef (ask Johnathon for details) (Hritik)
+
+- Add recipes, mini tutorials to lobby scene
