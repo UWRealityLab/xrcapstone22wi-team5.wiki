@@ -1,4 +1,4 @@
-Features:
+Features: These need to be done by Monday!
 - Add new levels (Johnathon)
 
 - Add new dishes to UI (Johnathon)
