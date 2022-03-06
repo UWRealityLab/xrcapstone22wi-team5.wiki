@@ -3,13 +3,13 @@ Features: These need to be done by Monday!
 
 - Add new dishes to UI (Johnathon)
 
-- Add tips to UI
+- Add tips to UI (Katherine)
 
 - Add lobby and in-game music (Johnathon)
 
 - Add new sound effects
 
-- Add tutorials for remaining dishes and head chef station
+- Add tutorials for remaining dishes and head chef station (Katherine)
 
 - Add menu/difficulty selection to lobby (Laksh)
 
