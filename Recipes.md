@@ -1,14 +1,14 @@
 Dish: Steak Frites
-Steak:
+- Steak:
 1. Season with ~7g of salt and ~5g of pepper
 2. Sear on high heat for 30s
 3. Cook on medium heat until desired doneness
 4. Take off heat and let rest for at least 45s before serving
 
-Bearnaise:
+- Bearnaise:
 1. Ladle ~150mL of Bearnaise sauce into a ramekin
 
-Fries:
+- Fries:
 1. Place cut potatoes into a metal basket
 3. Submerge basket in frying oil and activate the fryer timer
 4. Once the timer goes off, remove fries
@@ -35,7 +35,7 @@ Dish: Table Bread
 
 Dish: Roast Chicken with Summer Vegetables
 
-Chicken and Vegetables:
+- Chicken and Vegetables:
 1. Add one chicken breast, 2 wings, and an order of vegetables to a roasting pan
 2. Season everything with salt and pepper and add about 75mL of olive oil to the pan
 3. Place in the 425° oven and activate the 'chicken' timer
@@ -43,7 +43,7 @@ Chicken and Vegetables:
 5. Add food to a dinner plate and save the roasting liquid in the pan
 6. Garnish everything with parsley
 
-Pan Sauce:
+- Pan Sauce:
 1. Take the roasting liquid from before and add 100mL of it to a sauce pan over high heat
 2. Add shallots and sauté until aromatic, around 10s
 3. Reduce heat and add 150mL of chardonnay white wine to deglaze 
