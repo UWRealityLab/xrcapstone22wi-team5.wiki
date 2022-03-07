@@ -7,7 +7,7 @@
 - Fries: salt, parsley
 - Chicken (breast and wings): salt, pepper, parsley
 - Vegetables: salt, pepper
-- Crab cakes: parsley
+- French onion soup: parsley
 6. The onion soup dish should indicate that the cheese still needs to be torched if the toastingTime field < 10.
 7. Truncate any float values shown to 1 decimal point
 8. Add recipe steps (will write another wiki page with this info) to the UI along with a small picture of the dish (use the dish prefabs). The user should now press 'A' to hide the UI, and 'X' and 'Y' as up/down to cycle between recipe pages and the stat page. On other words, there should be 6 pages for the UI (stat page (default), Table Bread, Steak Frites, French Onion Soup, Crab Cakes, Roast Chicken)
