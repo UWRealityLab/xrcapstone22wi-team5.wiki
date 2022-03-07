@@ -6,7 +6,7 @@ Steak:
 4. Take off heat and let rest for at least 45s before serving
 
 Bearnaise:
-1. Ladle Bearnaise sauce into ramekin
+1. Ladle ~150mL of Bearnaise sauce into a ramekin
 
 Fries:
 1. Place cut potatoes into a metal basket
@@ -16,16 +16,16 @@ Fries:
 * for extra crispy fries, leave the fries submerged for another 10 seconds
 
 Dish: French Onion Soup
-1. Ladle about 400mL-500mL of onion soup into a soup bowl
+1. Ladle 450mL of onion soup into a soup bowl
 2. Add sliced baguette to bowl
 3. Grate 5g of Gruyere cheese on top of the soup
 4. Melt the cheese using the torch for 10 seconds
 
 Dish: Crab cakes
-1. Warm some oil in a skillet on high heat
+1. Warm 50mL of oil in a skillet on high heat
 2. Sear 2 crab cakes on high heat for 20s
 3. Reduce heat to medium and cook until the internal temperature is 165°F
-4. Add crab cakes to an appetizer plate and ladle 1-2 scoops of Bearnaise sauce on top
+4. Add crab cakes to an appetizer plate and ladle 150mL of Bearnaise sauce on top
 5. Garnish with fresh sprouts
 
 Dish: Table Bread
