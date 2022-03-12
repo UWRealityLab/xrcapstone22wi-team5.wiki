@@ -15,6 +15,7 @@ Laksh
 Katherine
 - Reduce movement speed in tutorials. It should be faster than the main game, but not that much
 - Reduce asset clutter in tutorials. Keep the completed dish prefab you are making and remove spawners and objects that are irrelevant for the dish the tutorial is for. (don't remove appliances though)
+- Add some boundary invisible walls to make sure players cannot leave the map
 - Play through all tutorials again and make sure they can all be done to completion
 - Follow the steps linked "here":https://github.com/UWRealityLab/xrcapstone22wi-team5/wiki/Head-Chef-Tutorial-Spec for creating head chef tutorial
 - After you're done with all of the tutorials, don't forget to bake your lighting for each level
