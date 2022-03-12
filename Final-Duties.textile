@@ -17,6 +17,7 @@ Katherine
 - Reduce asset clutter in tutorials. Keep the completed dish prefab you are making and remove spawners and objects that are irrelevant for the dish the tutorial is for. (don't remove appliances though)
 - Play through all tutorials again and make sure they can all be done to completion
 - Follow the steps linked "here":https://github.com/UWRealityLab/xrcapstone22wi-team5/wiki/Head-Chef-Tutorial-Spec for creating head chef tutorial
+- After you're done with all of the tutorials, don't forget to bake your lighting for each level
 
 Hritik
 - You're off the hook for bug fixing. If you have free time, please assist others in play testing their features if they request for help.
